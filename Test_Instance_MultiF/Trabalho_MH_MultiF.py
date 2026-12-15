@@ -967,7 +967,7 @@ def inteiro_positivo(valor):
 
 
 def analisar_argumentos():
-    cpus = len(os.sched_getaffinity(0))
+    cpus = len(os.sched_getaffinity(0)) if hasattr(os, "sched_getaffinity") else (os.cpu_count() or 1)
     parser = argparse.ArgumentParser(
         description="Executa em paralelo os métodos do CFLP com o limite oficial por rodada.",
     )
