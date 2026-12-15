@@ -12,6 +12,8 @@ Trabalho de metaheurísticas para o problema de localização de facilidades cap
 | `Trabalho_MH_Colab_Final*.ipynb` | Notebooks finais, feitos para o Google Colab |
 | `rodar_referencia_scipy*.sh` | Rodam o SciPy em lote e consolidam os CSVs |
 
+As pastas `plots_V3_scipy/` e `plots_multif_v3/` guardam cópias dos scripts que geraram aqueles gráficos, como registro. Para rodar, use os scripts da raiz de `Test_Instance_MultiF/`.
+
 ## Ambiente local
 
 Use Python 3.11 ou 3.12. Com o [uv](https://docs.astral.sh/uv/):
@@ -28,7 +30,7 @@ No macOS, os scripts `.sh` também precisam do `flock`: `brew install flock`.
 
 ## Instâncias
 
-As instâncias estão em `Test_Instance_MultiF/Instances_MH.zip`. Os scripts extraem o ZIP sozinhos na primeira execução, numa pasta `instancias_*` ignorada pelo git. Se o ZIP não estiver lá, eles o baixam do Google Drive.
+As instâncias são os dados do problema: para cada facilidade, a capacidade e o custo de abertura; para cada cliente, a demanda; os custos de transporte; e os pares de clientes em conflito. Os 14 arquivos (`toy.txt` e `InstanciaI_50.txt` a `InstanciaI_1000.txt`) estão em `Test_Instance_MultiF/Instances_MH.zip`. Os scripts extraem o ZIP numa pasta `instancias_*`, ignorada pelo git. Se não acharem o ZIP, eles o baixam do Google Drive.
 
 Os tamanhos aceitos em `--instancias` são `4` (a instância `toy`) e `50 100 150 200 250 300 400 500 600 700 800 900 1000`.
 
@@ -36,12 +38,14 @@ Os tamanhos aceitos em `--instancias` são `4` (a instância `toy`) e `50 100 15
 
 Rode cada script de dentro da pasta dele. Todos aceitam `--help`.
 
-**Teste rápido** (instância `toy`, uma semente, alguns segundos):
+**Teste rápido.** Antes do experimento completo, que leva horas, confira se o ambiente funciona. Este comando roda cada método uma vez, na menor instância (`toy`, 4 facilidades) e com uma só semente, e termina em segundos. Os CSVs vão para `/tmp/teste`, sem misturar com os resultados do repositório.
 
 ```bash
 cd Test_Instance_MultiF
 python Trabalho_MH_MultiF_v3.py --instancias 4 --sementes 42 --saida /tmp/teste --plots /tmp/teste
 ```
+
+Se tudo estiver certo, cada método imprime uma linha como `toy | GA | semente 42 | Best 7932 | 4.00 s`. O ótimo da `toy` é 7932, e os métodos devem chegar nele ou ficar bem perto.
 
 **Opções comuns** a todas as versões:
 
@@ -61,14 +65,16 @@ Cada rodada dura tantos segundos quanto o número de facilidades: 50 s na instâ
 
 O v3 também aceita `--somente-plots`, que refaz tabelas e figuras sem rodar nada.
 
-**Path Relinking** (em `Test_Instance_MultiF_PR_FINAL/`). Passe o ZIP da outra pasta para não baixar de novo:
+**Path Relinking** (em `Test_Instance_MultiF_PR_FINAL/`). O Path Relinking (PR) parte de uma solução boa e vai alterando-a, passo a passo, em direção a outra solução boa (a "guia"). No caminho, avalia as soluções intermediárias. Os métodos são `"GRASP + PR com grafos"` e `"GA + PR"`.
+
+O script procura o ZIP das instâncias na própria pasta, mas ele fica em `Test_Instance_MultiF/`. Por isso, indique o caminho com `--zip`. Sem essa opção, o script baixa o mesmo ZIP do Google Drive.
 
 ```bash
 cd Test_Instance_MultiF_PR_FINAL
 python Trabalho_MH_MultiF_PR.py --zip ../Test_Instance_MultiF/Instances_MH.zip
 ```
 
-Métodos: `"GRASP + PR com grafos"` e `"GA + PR"`. Saída padrão: `resultados_multif_cpu_pr/`.
+Os resultados já versionados estão em `rodadas_multif_PR.csv` e `resumo_multif_PR.csv`, nesta pasta. Uma nova execução grava em `resultados_multif_cpu_pr/` e não altera esses dois arquivos.
 
 ## Referência exata (SciPy/HiGHS)
 

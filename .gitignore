@@ -3,3 +3,4 @@
 instancias_multif*/
 instancias_scipy/
 __pycache__/
+*.lock

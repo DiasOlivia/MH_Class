@@ -1,5 +1,7 @@
 # Contexto do trabalho de Metaheurísticas — CFLP com conflitos
 
+> **Documento histórico.** Este texto registra o início do trabalho, em 20/11/2026. Depois disso as metaheurísticas foram implementadas e executadas: veja o [README](../README.md), os scripts em `Test_Instance_MultiF/` e `Test_Instance_MultiF_PR_FINAL/` e os notebooks `Trabalho_MH_Colab_Final*.ipynb`.
+
 **Atualizado em:** 20/11/2026  
 **Status:** formulação e `toy.txt` documentados; exemplo completo da professora para Mochila 0-1 reconstruído em 24 células (1 Markdown + 23 Python), mas não executado/validado nesta conversa. O exemplo de leitura de `toy.txt` também foi examinado. As metaheurísticas para CFLP ainda não foram implementadas.
 
