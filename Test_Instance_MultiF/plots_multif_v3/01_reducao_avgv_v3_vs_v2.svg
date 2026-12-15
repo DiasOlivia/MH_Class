@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1230 451" width="1230" height="451" role="img" aria-label="Custo médio da V3 em relação à V2">
+<style>text{font-family:DejaVu Sans,sans-serif;fill:#172a40} .muted{fill:#43576b}.grid{stroke:#dce4ed;stroke-width:1}.axis{stroke:#76889a}</style>
+<rect width="1230" height="451" fill="white"/>
+<text x="48.00" y="41.00" text-anchor="start" font-size="24" font-weight="700" class="">Custo médio da V3 em relação à V2</text>
+<text x="48.00" y="68.00" text-anchor="start" font-size="12" font-weight="400" class="muted">Cada célula compara dez rodadas viáveis de cada versão, com o mesmo limite de tempo.</text>
+<text x="256.82" y="104.00" text-anchor="middle" font-size="11" font-weight="400" class="">toy</text>
+<text x="326.46" y="104.00" text-anchor="middle" font-size="11" font-weight="400" class="">I_50</text>
+<text x="396.11" y="104.00" text-anchor="middle" font-size="11" font-weight="400" class="">I_100</text>
+<text x="465.75" y="104.00" text-anchor="middle" font-size="11" font-weight="400" class="">I_150</text>
+<text x="535.39" y="104.00" text-anchor="middle" font-size="11" font-weight="400" class="">I_200</text>
+<text x="605.04" y="104.00" text-anchor="middle" font-size="11" font-weight="400" class="">I_250</text>
+<text x="674.68" y="104.00" text-anchor="middle" font-size="11" font-weight="400" class="">I_300</text>
+<text x="744.32" y="104.00" text-anchor="middle" font-size="11" font-weight="400" class="">I_400</text>
+<text x="813.96" y="104.00" text-anchor="middle" font-size="11" font-weight="400" class="">I_500</text>
+<text x="883.61" y="104.00" text-anchor="middle" font-size="11" font-weight="400" class="">I_600</text>
+<text x="953.25" y="104.00" text-anchor="middle" font-size="11" font-weight="400" class="">I_700</text>
+<text x="1022.89" y="104.00" text-anchor="middle" font-size="11" font-weight="400" class="">I_800</text>
+<text x="1092.54" y="104.00" text-anchor="middle" font-size="11" font-weight="400" class="">I_900</text>
+<text x="1162.18" y="104.00" text-anchor="middle" font-size="11" font-weight="400" class="">I_1000</text>
+<text x="208.00" y="150.00" text-anchor="end" font-size="12" font-weight="400" class="">Gulosa</text>
+<rect x="222.00" y="119.00" width="66.64" height="50.00" fill="#e9eef4"/>
+<text x="255.32" y="150.00" text-anchor="middle" font-size="11" font-weight="400" class="">0,0%</text>
+<rect x="291.64" y="119.00" width="66.64" height="50.00" fill="#d9f1e8"/>
+<text x="324.96" y="150.00" text-anchor="middle" font-size="11" font-weight="400" class="">+0,6%</text>
+<rect x="361.29" y="119.00" width="66.64" height="50.00" fill="#e9eef4"/>
+<text x="394.61" y="150.00" text-anchor="middle" font-size="11" font-weight="400" class="">0,0%</text>
+<rect x="430.93" y="119.00" width="66.64" height="50.00" fill="#e9eef4"/>
+<text x="464.25" y="150.00" text-anchor="middle" font-size="11" font-weight="400" class="">0,0%</text>
+<rect x="500.57" y="119.00" width="66.64" height="50.00" fill="#f9e6d5"/>
+<text x="533.89" y="150.00" text-anchor="middle" font-size="11" font-weight="400" class="">-0,1%</text>
+<rect x="570.21" y="119.00" width="66.64" height="50.00" fill="#e9eef4"/>
+<text x="603.54" y="150.00" text-anchor="middle" font-size="11" font-weight="400" class="">0,0%</text>
+<rect x="639.86" y="119.00" width="66.64" height="50.00" fill="#e9eef4"/>
+<text x="673.18" y="150.00" text-anchor="middle" font-size="11" font-weight="400" class="">0,0%</text>
+<rect x="709.50" y="119.00" width="66.64" height="50.00" fill="#e9eef4"/>
+<text x="742.82" y="150.00" text-anchor="middle" font-size="11" font-weight="400" class="">0,0%</text>
+<rect x="779.14" y="119.00" width="66.64" height="50.00" fill="#e9eef4"/>
+<text x="812.46" y="150.00" text-anchor="middle" font-size="11" font-weight="400" class="">0,0%</text>
+<rect x="848.79" y="119.00" width="66.64" height="50.00" fill="#e9eef4"/>
+<text x="882.11" y="150.00" text-anchor="middle" font-size="11" font-weight="400" class="">0,0%</text>
+<rect x="918.43" y="119.00" width="66.64" height="50.00" fill="#e9eef4"/>
+<text x="951.75" y="150.00" text-anchor="middle" font-size="11" font-weight="400" class="">0,0%</text>
+<rect x="988.07" y="119.00" width="66.64" height="50.00" fill="#e9eef4"/>
+<text x="1021.39" y="150.00" text-anchor="middle" font-size="11" font-weight="400" class="">0,0%</text>
+<rect x="1057.71" y="119.00" width="66.64" height="50.00" fill="#e9eef4"/>
+<text x="1091.04" y="150.00" text-anchor="middle" font-size="11" font-weight="400" class="">0,0%</text>
+<rect x="1127.36" y="119.00" width="66.64" height="50.00" fill="#e9eef4"/>
+<text x="1160.68" y="150.00" text-anchor="middle" font-size="11" font-weight="400" class="">0,0%</text>
+<text x="208.00" y="206.00" text-anchor="end" font-size="12" font-weight="400" class="">GRASP</text>
+<rect x="222.00" y="175.00" width="66.64" height="50.00" fill="#e9eef4"/>
+<text x="255.32" y="206.00" text-anchor="middle" font-size="11" font-weight="400" class="">0,0%</text>
+<rect x="291.64" y="175.00" width="66.64" height="50.00" fill="#d9f1e8"/>
+<text x="324.96" y="206.00" text-anchor="middle" font-size="11" font-weight="400" class="">+6,1%</text>
+<rect x="361.29" y="175.00" width="66.64" height="50.00" fill="#d9f1e8"/>
+<text x="394.61" y="206.00" text-anchor="middle" font-size="11" font-weight="400" class="">+5,8%</text>
+<rect x="430.93" y="175.00" width="66.64" height="50.00" fill="#d9f1e8"/>
+<text x="464.25" y="206.00" text-anchor="middle" font-size="11" font-weight="400" class="">+5,4%</text>
+<rect x="500.57" y="175.00" width="66.64" height="50.00" fill="#d9f1e8"/>
+<text x="533.89" y="206.00" text-anchor="middle" font-size="11" font-weight="400" class="">+6,0%</text>
+<rect x="570.21" y="175.00" width="66.64" height="50.00" fill="#d9f1e8"/>
+<text x="603.54" y="206.00" text-anchor="middle" font-size="11" font-weight="400" class="">+4,9%</text>
+<rect x="639.86" y="175.00" width="66.64" height="50.00" fill="#d9f1e8"/>
+<text x="673.18" y="206.00" text-anchor="middle" font-size="11" font-weight="400" class="">+5,2%</text>
+<rect x="709.50" y="175.00" width="66.64" height="50.00" fill="#d9f1e8"/>
+<text x="742.82" y="206.00" text-anchor="middle" font-size="11" font-weight="400" class="">+3,6%</text>
+<rect x="779.14" y="175.00" width="66.64" height="50.00" fill="#d9f1e8"/>
+<text x="812.46" y="206.00" text-anchor="middle" font-size="11" font-weight="400" class="">+3,6%</text>
+<rect x="848.79" y="175.00" width="66.64" height="50.00" fill="#d9f1e8"/>
+<text x="882.11" y="206.00" text-anchor="middle" font-size="11" font-weight="400" class="">+3,5%</text>
+<rect x="918.43" y="175.00" width="66.64" height="50.00" fill="#d9f1e8"/>
+<text x="951.75" y="206.00" text-anchor="middle" font-size="11" font-weight="400" class="">+3,1%</text>
+<rect x="988.07" y="175.00" width="66.64" height="50.00" fill="#d9f1e8"/>
+<text x="1021.39" y="206.00" text-anchor="middle" font-size="11" font-weight="400" class="">+3,0%</text>
+<rect x="1057.71" y="175.00" width="66.64" height="50.00" fill="#d9f1e8"/>
+<text x="1091.04" y="206.00" text-anchor="middle" font-size="11" font-weight="400" class="">+3,1%</text>
+<rect x="1127.36" y="175.00" width="66.64" height="50.00" fill="#d9f1e8"/>
+<text x="1160.68" y="206.00" text-anchor="middle" font-size="11" font-weight="400" class="">+3,2%</text>
+<text x="208.00" y="262.00" text-anchor="end" font-size="12" font-weight="400" class="">GRASP + SA</text>
+<rect x="222.00" y="231.00" width="66.64" height="50.00" fill="#f9e6d5"/>
+<text x="255.32" y="262.00" text-anchor="middle" font-size="11" font-weight="400" class="">-0,1%</text>
+<rect x="291.64" y="231.00" width="66.64" height="50.00" fill="#d9f1e8"/>
+<text x="324.96" y="262.00" text-anchor="middle" font-size="11" font-weight="400" class="">+1,5%</text>
+<rect x="361.29" y="231.00" width="66.64" height="50.00" fill="#d9f1e8"/>
+<text x="394.61" y="262.00" text-anchor="middle" font-size="11" font-weight="400" class="">+1,8%</text>
+<rect x="430.93" y="231.00" width="66.64" height="50.00" fill="#d9f1e8"/>
+<text x="464.25" y="262.00" text-anchor="middle" font-size="11" font-weight="400" class="">+0,7%</text>
+<rect x="500.57" y="231.00" width="66.64" height="50.00" fill="#d9f1e8"/>
+<text x="533.89" y="262.00" text-anchor="middle" font-size="11" font-weight="400" class="">+0,9%</text>
+<rect x="570.21" y="231.00" width="66.64" height="50.00" fill="#d9f1e8"/>
+<text x="603.54" y="262.00" text-anchor="middle" font-size="11" font-weight="400" class="">+0,6%</text>
+<rect x="639.86" y="231.00" width="66.64" height="50.00" fill="#d9f1e8"/>
+<text x="673.18" y="262.00" text-anchor="middle" font-size="11" font-weight="400" class="">+0,4%</text>
+<rect x="709.50" y="231.00" width="66.64" height="50.00" fill="#d9f1e8"/>
+<text x="742.82" y="262.00" text-anchor="middle" font-size="11" font-weight="400" class="">+0,4%</text>
+<rect x="779.14" y="231.00" width="66.64" height="50.00" fill="#d9f1e8"/>
+<text x="812.46" y="262.00" text-anchor="middle" font-size="11" font-weight="400" class="">+0,5%</text>
+<rect x="848.79" y="231.00" width="66.64" height="50.00" fill="#d9f1e8"/>
+<text x="882.11" y="262.00" text-anchor="middle" font-size="11" font-weight="400" class="">+0,1%</text>
+<rect x="918.43" y="231.00" width="66.64" height="50.00" fill="#d9f1e8"/>
+<text x="951.75" y="262.00" text-anchor="middle" font-size="11" font-weight="400" class="">+0,1%</text>
+<rect x="988.07" y="231.00" width="66.64" height="50.00" fill="#d9f1e8"/>
+<text x="1021.39" y="262.00" text-anchor="middle" font-size="11" font-weight="400" class="">+0,1%</text>
+<rect x="1057.71" y="231.00" width="66.64" height="50.00" fill="#d9f1e8"/>
+<text x="1091.04" y="262.00" text-anchor="middle" font-size="11" font-weight="400" class="">+0,3%</text>
+<rect x="1127.36" y="231.00" width="66.64" height="50.00" fill="#d9f1e8"/>
+<text x="1160.68" y="262.00" text-anchor="middle" font-size="11" font-weight="400" class="">+0,1%</text>
+<text x="208.00" y="318.00" text-anchor="end" font-size="12" font-weight="400" class="">GRASP + SA com grafos</text>
+<rect x="222.00" y="287.00" width="66.64" height="50.00" fill="#e9eef4"/>
+<text x="255.32" y="318.00" text-anchor="middle" font-size="11" font-weight="400" class="">0,0%</text>
+<rect x="291.64" y="287.00" width="66.64" height="50.00" fill="#d9f1e8"/>
+<text x="324.96" y="318.00" text-anchor="middle" font-size="11" font-weight="400" class="">+3,6%</text>
+<rect x="361.29" y="287.00" width="66.64" height="50.00" fill="#d9f1e8"/>
+<text x="394.61" y="318.00" text-anchor="middle" font-size="11" font-weight="400" class="">+4,2%</text>
+<rect x="430.93" y="287.00" width="66.64" height="50.00" fill="#d9f1e8"/>
+<text x="464.25" y="318.00" text-anchor="middle" font-size="11" font-weight="400" class="">+4,1%</text>
+<rect x="500.57" y="287.00" width="66.64" height="50.00" fill="#d9f1e8"/>
+<text x="533.89" y="318.00" text-anchor="middle" font-size="11" font-weight="400" class="">+5,4%</text>
+<rect x="570.21" y="287.00" width="66.64" height="50.00" fill="#d9f1e8"/>
+<text x="603.54" y="318.00" text-anchor="middle" font-size="11" font-weight="400" class="">+3,8%</text>
+<rect x="639.86" y="287.00" width="66.64" height="50.00" fill="#d9f1e8"/>
+<text x="673.18" y="318.00" text-anchor="middle" font-size="11" font-weight="400" class="">+4,4%</text>
+<rect x="709.50" y="287.00" width="66.64" height="50.00" fill="#d9f1e8"/>
+<text x="742.82" y="318.00" text-anchor="middle" font-size="11" font-weight="400" class="">+3,2%</text>
+<rect x="779.14" y="287.00" width="66.64" height="50.00" fill="#d9f1e8"/>
+<text x="812.46" y="318.00" text-anchor="middle" font-size="11" font-weight="400" class="">+3,4%</text>
+<rect x="848.79" y="287.00" width="66.64" height="50.00" fill="#d9f1e8"/>
+<text x="882.11" y="318.00" text-anchor="middle" font-size="11" font-weight="400" class="">+3,2%</text>
+<rect x="918.43" y="287.00" width="66.64" height="50.00" fill="#d9f1e8"/>
+<text x="951.75" y="318.00" text-anchor="middle" font-size="11" font-weight="400" class="">+3,2%</text>
+<rect x="988.07" y="287.00" width="66.64" height="50.00" fill="#d9f1e8"/>
+<text x="1021.39" y="318.00" text-anchor="middle" font-size="11" font-weight="400" class="">+2,5%</text>
+<rect x="1057.71" y="287.00" width="66.64" height="50.00" fill="#d9f1e8"/>
+<text x="1091.04" y="318.00" text-anchor="middle" font-size="11" font-weight="400" class="">+2,4%</text>
+<rect x="1127.36" y="287.00" width="66.64" height="50.00" fill="#d9f1e8"/>
+<text x="1160.68" y="318.00" text-anchor="middle" font-size="11" font-weight="400" class="">+2,3%</text>
+<text x="208.00" y="374.00" text-anchor="end" font-size="12" font-weight="400" class="">GA</text>
+<rect x="222.00" y="343.00" width="66.64" height="50.00" fill="#e9eef4"/>
+<text x="255.32" y="374.00" text-anchor="middle" font-size="11" font-weight="400" class="">0,0%</text>
+<rect x="291.64" y="343.00" width="66.64" height="50.00" fill="#9edbc5"/>
+<text x="324.96" y="374.00" text-anchor="middle" font-size="11" font-weight="400" class="">+16,9%</text>
+<rect x="361.29" y="343.00" width="66.64" height="50.00" fill="#9edbc5"/>
+<text x="394.61" y="374.00" text-anchor="middle" font-size="11" font-weight="400" class="">+27,6%</text>
+<rect x="430.93" y="343.00" width="66.64" height="50.00" fill="#9edbc5"/>
+<text x="464.25" y="374.00" text-anchor="middle" font-size="11" font-weight="400" class="">+35,4%</text>
+<rect x="500.57" y="343.00" width="66.64" height="50.00" fill="#9edbc5"/>
+<text x="533.89" y="374.00" text-anchor="middle" font-size="11" font-weight="400" class="">+38,4%</text>
+<rect x="570.21" y="343.00" width="66.64" height="50.00" fill="#9edbc5"/>
+<text x="603.54" y="374.00" text-anchor="middle" font-size="11" font-weight="400" class="">+40,5%</text>
+<rect x="639.86" y="343.00" width="66.64" height="50.00" fill="#9edbc5"/>
+<text x="673.18" y="374.00" text-anchor="middle" font-size="11" font-weight="400" class="">+42,8%</text>
+<rect x="709.50" y="343.00" width="66.64" height="50.00" fill="#9edbc5"/>
+<text x="742.82" y="374.00" text-anchor="middle" font-size="11" font-weight="400" class="">+40,7%</text>
+<rect x="779.14" y="343.00" width="66.64" height="50.00" fill="#9edbc5"/>
+<text x="812.46" y="374.00" text-anchor="middle" font-size="11" font-weight="400" class="">+44,2%</text>
+<rect x="848.79" y="343.00" width="66.64" height="50.00" fill="#9edbc5"/>
+<text x="882.11" y="374.00" text-anchor="middle" font-size="11" font-weight="400" class="">+45,1%</text>
+<rect x="918.43" y="343.00" width="66.64" height="50.00" fill="#9edbc5"/>
+<text x="951.75" y="374.00" text-anchor="middle" font-size="11" font-weight="400" class="">+46,7%</text>
+<rect x="988.07" y="343.00" width="66.64" height="50.00" fill="#9edbc5"/>
+<text x="1021.39" y="374.00" text-anchor="middle" font-size="11" font-weight="400" class="">+45,6%</text>
+<rect x="1057.71" y="343.00" width="66.64" height="50.00" fill="#9edbc5"/>
+<text x="1091.04" y="374.00" text-anchor="middle" font-size="11" font-weight="400" class="">+49,1%</text>
+<rect x="1127.36" y="343.00" width="66.64" height="50.00" fill="#9edbc5"/>
+<text x="1160.68" y="374.00" text-anchor="middle" font-size="11" font-weight="400" class="">+49,5%</text>
+<text x="222.00" y="430.00" text-anchor="start" font-size="12" font-weight="400" class="muted">Redução positiva indica custo médio menor com a V3.</text>
+</svg>

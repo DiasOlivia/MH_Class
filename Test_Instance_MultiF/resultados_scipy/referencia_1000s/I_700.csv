@@ -1,0 +1,2 @@
+Inst,Status,Otimo,MelhorCustoConhecido,OrigemMelhorCusto,ViavelValidadoNoScript,MelhorMH,LimiteInferior,GapComprovacaoPct,Tempo_s,ChamadasMILP,CortesConflito
+InstanciaI_700,LIMITE_TEMPO,,370308,MH original,453917,370308,241914.90821795506,34.67197354149652,1004.58,1,0

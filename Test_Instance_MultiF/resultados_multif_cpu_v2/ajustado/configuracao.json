@@ -1,0 +1,7 @@
+{
+  "perfil": "ajustado",
+  "ratear_por_capacidade": true,
+  "alpha_construcao": 0.05,
+  "alpha_arcos": 0.05,
+  "temperatura_relativa_matriz": 0.05
+}

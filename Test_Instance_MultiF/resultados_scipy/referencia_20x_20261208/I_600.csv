@@ -1,0 +1,2 @@
+Inst,Status,Otimo,MelhorCustoConhecido,OrigemMelhorCusto,ViavelValidadoNoScript,MelhorMH,LimiteInferior,GapComprovacaoPct,Tempo_s,ChamadasMILP,CortesConflito
+InstanciaI_600,LIMITE_TEMPO,,241837,V3 · GRASP + SA com grafos,317701,241837,215958.23211341831,10.700913378259607,12001.735,1,0

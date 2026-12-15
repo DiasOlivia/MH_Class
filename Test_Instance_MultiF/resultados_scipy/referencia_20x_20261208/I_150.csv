@@ -1,0 +1,2 @@
+Inst,Status,Otimo,MelhorCustoConhecido,OrigemMelhorCusto,ViavelValidadoNoScript,MelhorMH,LimiteInferior,GapComprovacaoPct,Tempo_s,ChamadasMILP,CortesConflito
+InstanciaI_150,LIMITE_TEMPO,,66642,V3 · GA,94448,66642,64222.0,3.6313435971309382,3000.113,5,138

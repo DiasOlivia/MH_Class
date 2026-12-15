@@ -1,0 +1,3 @@
+Par,OrdemNoPar,Threads,VersaoHiGHS,SementeHiGHS,Orcamento_s,Inst,Status,Otimo,MelhorCustoConhecido,OrigemMelhorCusto,ViavelValidadoNoScript,MelhorMH,LimiteInferior,GapComprovacaoPct,Tempo_s,ChamadasMILP,CortesConflito
+1,1,1,1.16.1,42,300.0,InstanciaI_1000,LIMITE_TEMPO,,358644,MH ajustada,608979,358644,310968.7529825866,13.293195206782597,301.445,1,0
+1,2,10,1.16.1,42,300.0,InstanciaI_1000,LIMITE_TEMPO,,358644,MH ajustada,608979,358644,310968.7529825866,13.293195206782597,302.02,1,0

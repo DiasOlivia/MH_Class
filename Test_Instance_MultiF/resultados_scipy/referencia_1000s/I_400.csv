@@ -1,0 +1,2 @@
+Inst,Status,Otimo,MelhorCustoConhecido,OrigemMelhorCusto,ViavelValidadoNoScript,MelhorMH,LimiteInferior,GapComprovacaoPct,Tempo_s,ChamadasMILP,CortesConflito
+InstanciaI_400,LIMITE_TEMPO,,229219,Solução validada pelo script,229219,229219,160396.88248064133,30.024612933203034,1001.05,1,0

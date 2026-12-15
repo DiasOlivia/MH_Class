@@ -1,0 +1,40 @@
+12 instância(s) pendente(s) | até 6 processos | 20 s por facilidade
+InstanciaI_500 | 500 facilidades | 1277 clientes
+InstanciaI_600 | 600 facilidades | 1483 clientes
+InstanciaI_700 | 700 facilidades | 1733 clientes
+InstanciaI_800 | 800 facilidades | 2020 clientes
+InstanciaI_900 | 900 facilidades | 2159 clientes
+InstanciaI_1000 | 1000 facilidades | 2305 clientes
+  LIMITE_TEMPO | ótimo None | melhor custo 206374 | limite inferior 185737.86712238018 | 10002.164 s
+CSV: /tf/DataProjects/MH/Test_Instance_MultiF/resultados_scipy/referencia_20x_20261208/I_500.csv
+InstanciaI_400 | 400 facilidades | 1012 clientes
+  LIMITE_TEMPO | ótimo None | melhor custo 241837 | limite inferior 215958.23211341831 | 12001.735 s
+CSV: /tf/DataProjects/MH/Test_Instance_MultiF/resultados_scipy/referencia_20x_20261208/I_600.csv
+InstanciaI_300 | 300 facilidades | 705 clientes
+  LIMITE_TEMPO | ótimo None | melhor custo 269014 | limite inferior 242000.8113419671 | 14003.850 s
+CSV: /tf/DataProjects/MH/Test_Instance_MultiF/resultados_scipy/referencia_20x_20261208/I_700.csv
+InstanciaI_250 | 250 facilidades | 601 clientes
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+  LIMITE_TEMPO | ótimo None | melhor custo 320433 | limite inferior 285684.2603016002 | 16005.274 s
+CSV: /tf/DataProjects/MH/Test_Instance_MultiF/resultados_scipy/referencia_20x_20261208/I_800.csv
+InstanciaI_200 | 200 facilidades | 479 clientes
+  LIMITE_TEMPO | ótimo None | melhor custo 119219 | limite inferior 110209.63434520394 | 6001.183 s
+CSV: /tf/DataProjects/MH/Test_Instance_MultiF/resultados_scipy/referencia_20x_20261208/I_300.csv
+  LIMITE_TEMPO | ótimo None | melhor custo 176862 | limite inferior 160454.4442259721 | 8001.918 s
+CSV: /tf/DataProjects/MH/Test_Instance_MultiF/resultados_scipy/referencia_20x_20261208/I_400.csv
+InstanciaI_150 | 150 facilidades | 345 clientes
+InstanciaI_100 | 100 facilidades | 253 clientes
+  LIMITE_TEMPO | ótimo None | melhor custo 332470 | limite inferior 293395.02821211604 | 18006.984 s
+CSV: /tf/DataProjects/MH/Test_Instance_MultiF/resultados_scipy/referencia_20x_20261208/I_900.csv
+  LIMITE_TEMPO | ótimo None | melhor custo 109865 | limite inferior 103234.56111420566 | 5000.348 s
+CSV: /tf/DataProjects/MH/Test_Instance_MultiF/resultados_scipy/referencia_20x_20261208/I_250.csv
+  OTIMO | ótimo 52952 | melhor custo 52952 | limite inferior 52952.0 | 2000.067 s
+CSV: /tf/DataProjects/MH/Test_Instance_MultiF/resultados_scipy/referencia_20x_20261208/I_100.csv
+  LIMITE_TEMPO | ótimo None | melhor custo 88350 | limite inferior 84216.69275221761 | 4000.312 s
+CSV: /tf/DataProjects/MH/Test_Instance_MultiF/resultados_scipy/referencia_20x_20261208/I_200.csv
+  LIMITE_TEMPO | ótimo None | melhor custo 351308 | limite inferior 311046.54333623516 | 20009.728 s
+CSV: /tf/DataProjects/MH/Test_Instance_MultiF/resultados_scipy/referencia_20x_20261208/I_1000.csv
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+  LIMITE_TEMPO | ótimo None | melhor custo 66642 | limite inferior 64222.0 | 3000.113 s
+CSV: /tf/DataProjects/MH/Test_Instance_MultiF/resultados_scipy/referencia_20x_20261208/I_150.csv
+CSV consolidado: /tf/DataProjects/MH/Test_Instance_MultiF/resultados_scipy/referencia_20x_20261208/I100_and_I1000.csv
