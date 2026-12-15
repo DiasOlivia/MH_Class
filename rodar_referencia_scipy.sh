@@ -13,7 +13,7 @@ tamanhos=(1000 900 800 700 600 500 400 300 250 200 150 100 50 4)
 
 ajuda() {
     cat <<'USO'
-Uso: bash MH/rodar_referencia_scipy.sh [opções]
+Uso: bash rodar_referencia_scipy.sh [opções]
 
   --processos N           Instâncias em paralelo (padrão: 4)
   --tempo SEGUNDOS        Orçamento por instância (padrão: 600; 0 sem limite)
