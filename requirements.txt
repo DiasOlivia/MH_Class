@@ -1,0 +1,5 @@
+numpy
+networkx
+scipy>=1.9        # scipy.optimize.milp
+matplotlib
+highspy           # só para comparar_threads_highs.py

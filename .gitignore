@@ -1,1 +1,5 @@
 .DS_Store
+.venv/
+instancias_multif*/
+instancias_scipy/
+__pycache__/
